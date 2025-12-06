@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Auto Certificate Generator</title>
+            <link rel="stylesheet" href="style.css">
+
+            <!-- Kannada font import -->
+            <link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+            <h2>Certificate Generator</h2>
+
+            <div class="form-box">
+                        <label>Name:</label><br>
+                        <input type="text" id="nameInput" placeholder="Enter Student Name"><br><br>
+
+                        <label>School Name:</label><br>
+                        <input type="text" id="schoolNameInput" placeholder="Enter School Name"><br><br>
+
+                        <label>Class Name:</label><br>
+                        <input type="text" id="classNameInput" placeholder="Enter Class Name"><br><br>
+
+                        <label>Upload Photo:</label><br>
+                        <input type="file" id="photoInput" accept="image/*"><br><br>
+
+                        <button onclick="generate()">Generate Certificate</button>
+            </div>
+
+            <button id="downloadBtn" onclick="downloadPDF()" style="display:none">Download as PDF</button>
+            <button id="printBtn" onclick="printCertificate()" style="display:none">Print Certificate</button>
+
+            <div id="certificate">
+                        <img src="img.jpeg" class="bg">
+                        <img id="userPhoto" class="photo">
+
+                        <div id="nameText"></div>
+                        <div id="schoolNameText"></div>
+                        <div id="classNameText"></div>
+            </div>
+
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+            <script src="script.js"></script>
+
+</body>
+
+</html>
